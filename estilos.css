@@ -101,6 +101,13 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
 .enlaces { display: flex; gap: 1.25rem; margin-top: 1rem !important; font-weight: 700; }
 .proyecto-solo { grid-template-columns: 1fr; }
 
+.proximamente { margin: 1rem 0 0; }
+.proximamente figcaption { max-width: var(--medida); margin-bottom: 1rem; color: var(--gris); }
+.proximamente figcaption strong { color: var(--jade); }
+.capturas { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.capturas img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--linea); }
+@media (max-width: 860px) { .capturas { grid-template-columns: 1fr; } }
+
 .galeria { margin: 0; display: grid; gap: 1rem; }
 .galeria img { width: 100%; height: auto; border-radius: 12px; background: var(--linea); display: block; }
 
