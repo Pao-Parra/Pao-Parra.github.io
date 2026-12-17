@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paola Parra · Diseño UI/UX y frontend</title>
+  <meta name="description" content="Portafolio de Paola Parra, estudiante de Ingeniería de Software en la UADY. Diseño UI/UX y desarrollo frontend con HTML, CSS y JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#trabajo">Ir a mis proyectos</a>
+
+  <header class="encabezado">
+    <a class="marca" href="#inicio">Paola Parra</a>
+    <nav aria-label="Principal">
+      <a href="#trabajo">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="portada">
+      <div class="portada-texto">
+        <img class="foto" src="https://github.com/Pao-Parra.png" alt="Foto de Paola Parra" width="96" height="96">
+        <h1>Diseño interfaces que se sienten como un detalle, y las programo.</h1>
+        <p class="bajada">Soy Paola, estudiante de Ingeniería de Software en la UADY, en Mérida. Me interesa el diseño UI/UX y el desarrollo frontend con JavaScript.</p>
+        <p class="bajada">Esta invitación la diseñé y la programé yo. Pruébala: cambia de evento, desplázate y confirma tu asistencia.</p>
+        <div class="acciones">
+          <a class="boton boton-lleno" href="#trabajo">Ver mis proyectos</a>
+          <a class="boton" href="https://www.linkedin.com/in/paola-parra-canche-ba5851324" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="demo" aria-label="Demo en vivo de una invitación web">
+        <div class="selector" role="tablist" aria-label="Elegir invitación">
+          <button role="tab" aria-selected="true" data-demo="paquete-esencial-xva%C3%B1os/">XV años</button>
+          <button role="tab" aria-selected="false" data-demo="paquete-esencial-boda/">Boda</button>
+          <button role="tab" aria-selected="false" data-demo="paquete-esencial-boda-sobre/">Boda con sobre</button>
+          <button role="tab" aria-selected="false" data-demo="paquete-esencial-eventoempresarial/">Evento</button>
+        </div>
+        <div class="telefono">
+          <iframe id="marcoDemo" title="Invitación de XV años en vivo"
+            src="https://pao-parra.github.io/invitaciones_web_portafolio/demos/paquete-esencial-xva%C3%B1os/"
+            loading="lazy"></iframe>
+        </div>
+        <a class="abrir-demo" id="abrirDemo" href="https://pao-parra.github.io/invitaciones_web_portafolio/demos/paquete-esencial-xva%C3%B1os/" target="_blank" rel="noopener">Abrir en pantalla completa</a>
+      </div>
+    </section>
+
+    <section id="trabajo" class="trabajo">
+      <h2>Proyectos</h2>
+
+      <article class="proyecto proyecto-solo">
+        <div class="proyecto-texto">
+          <h3>Invitaciones web</h3>
+          <p>Invitaciones digitales para bodas, XV años y eventos, hechas desde cero sin frameworks. Cada una tiene cuenta regresiva, música, animaciones y un formulario para confirmar asistencia por WhatsApp o en una hoja de Google.</p>
+          <p class="aporte"><strong>Mi parte:</strong> diseño y desarrollo completo.</p>
+          <p class="tecnologias">HTML, CSS, JavaScript, Google Apps Script</p>
+          <p class="enlaces"><a href="https://github.com/Pao-Parra/invitaciones_web_portafolio">Ver código</a> <a href="#inicio">Probar el demo de arriba</a></p>
+        </div>
+      </article>
+
+      <article class="proyecto proyecto-figma">
+        <div class="proyecto-texto">
+          <h3>Animaciones en Figma</h3>
+          <p>Tres prototipos para estudiar cómo el movimiento guía la mirada: un carrusel que se arrastra con el mouse, la entrada de una invitación que avanza con clics y una invitación de boda que se recorre con el teclado.</p>
+          <p class="aporte"><strong>Mi parte:</strong> diseño, prototipado y animación con Smart Animate.</p>
+          <p class="tecnologias">Figma</p>
+          <p class="enlaces"><a href="https://github.com/Pao-Parra/animaciones-figma">Ver prototipos</a></p>
+        </div>
+        <figure class="galeria">
+          <img src="https://raw.githubusercontent.com/Pao-Parra/animaciones-figma/main/capturas/carrusel.gif" alt="Carrusel de fotografías que cambia de categoría al arrastrar" loading="lazy">
+          <img src="https://raw.githubusercontent.com/Pao-Parra/animaciones-figma/main/capturas/objeto.gif" alt="Invitación de boda con anillos animados" loading="lazy">
+        </figure>
+      </article>
+
+      <h2 class="subtitulo">En equipo</h2>
+      <p class="intro-equipo">Proyectos escolares en FMAT-UADY donde trabajé con otras personas. Indico qué hice yo en cada uno.</p>
+
+      <ul class="lista-equipo">
+        <li>
+          <h3><a href="https://github.com/cesardzul-byte/nexus-fmat">Nexus FMAT</a></h3>
+          <p>Sistema web para agendar asesorías entre estudiantes, con validación de horarios y estadísticas.</p>
+          <p class="aporte"><strong>Mi parte:</strong> interfaz y pruebas de usuario.</p>
+          <p class="tecnologias">PHP, MySQL, HTML, CSS, JavaScript</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/cesardzul-byte/LaUltimaMilpa">La Última Milpa</a></h3>
+          <p>Prototipo de juego de supervivencia en una milpa maya de Yucatán. En desarrollo.</p>
+          <p class="aporte"><strong>Mi parte:</strong> guía de estilo visual y recursos gráficos.</p>
+          <p class="tecnologias">Godot 4</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/ALEXANDER242164/sistema-gestion-ferreteria">Sistema de ferretería</a></h3>
+          <p>Sistema web de inventario y ventas con patrones de diseño.</p>
+          <p class="aporte"><strong>Mi parte:</strong> análisis del sistema y diagramas UML.</p>
+          <p class="tecnologias">UML, Java, Spring Boot</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/Luis-villanueva-valdivia/SistemaGestionAbarrotes">Sistema de abarrotes</a></h3>
+          <p>Refactorización de una app de inventario y ventas sin cambiar su comportamiento.</p>
+          <p class="aporte"><strong>Mi parte:</strong> movimiento de funciones entre clases, diagrama de clases y documentación.</p>
+          <p class="tecnologias">Java, JavaFX, SQLite</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="sobre-mi" class="sobre-mi">
+      <h2>Sobre mí</h2>
+      <div class="sobre-mi-texto">
+        <p>Me gusta entender por qué funcionan las cosas, no solo cómo hacerlas. Antes de escribir código quiero saber a quién le sirve la solución y qué necesita.</p>
+        <p>Aprendo por interés propio: casi todo lo que ves aquí empezó porque algo me llamó la atención y quise saber cómo se hacía. Ahora estoy profundizando en JavaScript moderno y en prototipado con Figma.</p>
+        <p>En equipo soy amigable y empatizo con mis compañeros. Busco prácticas profesionales donde pueda aprender de personas con experiencia y aportar desde el primer día.</p>
+      </div>
+      <dl class="herramientas">
+        <div><dt>Diseño</dt><dd>Figma</dd></div>
+        <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript</dd></div>
+        <div><dt>Backend y datos</dt><dd>PHP, MySQL, Java</dd></div>
+        <div><dt>Trabajo en equipo</dt><dd>Git, GitHub</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="contacto" class="contacto">
+    <h2>¿Platicamos?</h2>
+    <p>Estoy buscando prácticas en diseño UI/UX o frontend.</p>
+    <p class="contacto-enlaces">
+      <a class="boton boton-lleno" href="mailto:paolalparrac@gmail.com">Escribirme un correo</a>
+      <a class="boton" href="https://www.linkedin.com/in/paola-parra-canche-ba5851324" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="boton" href="https://github.com/Pao-Parra" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </footer>
+
+  <script>
+    // Cambia la invitación que se ve dentro del teléfono.
+    const base = 'https://pao-parra.github.io/invitaciones_web_portafolio/demos/';
+    const marco = document.getElementById('marcoDemo');
+    const abrir = document.getElementById('abrirDemo');
+    const pestanas = document.querySelectorAll('.selector button');
+    pestanas.forEach(function (boton) {
+      boton.addEventListener('click', function () {
+        pestanas.forEach(function (b) { b.setAttribute('aria-selected', 'false'); });
+        boton.setAttribute('aria-selected', 'true');
+        marco.src = base + boton.dataset.demo;
+        marco.title = 'Invitación de ' + boton.textContent + ' en vivo';
+        abrir.href = base + boton.dataset.demo;
+      });
+    });
+  </script>
+</body>
+</html>

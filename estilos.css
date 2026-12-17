@@ -1,0 +1,145 @@
+/* Paleta inspirada en Yucatán: añil, jade, cal y flor de mayo */
+:root {
+  --anil: #23305E;
+  --anil-claro: #3A4C8A;
+  --jade: #1F6F5C;
+  --cal: #F4F6F5;
+  --flor: #E8638C;
+  --tinta: #1A2033;
+  --gris: #5B6275;
+  --linea: #D9DEE3;
+
+  --display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --texto: 'Atkinson Hyperlegible', system-ui, sans-serif;
+
+  --medida: 68ch;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--cal);
+  color: var(--tinta);
+  font-family: var(--texto);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+a { color: var(--anil-claro); text-underline-offset: 3px; }
+a:hover { color: var(--flor); }
+:focus-visible { outline: 3px solid var(--flor); outline-offset: 3px; border-radius: 4px; }
+
+.saltar { position: absolute; left: -9999px; }
+.saltar:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; z-index: 10; }
+
+h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+
+/* Encabezado */
+.encabezado {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  max-width: 1180px; margin: 0 auto; padding: 1.25rem 1.5rem;
+}
+.marca { font-family: var(--display); font-weight: 800; font-size: 1.25rem; color: var(--anil); text-decoration: none; }
+.encabezado nav { display: flex; gap: 1.25rem; }
+.encabezado nav a { color: var(--tinta); text-decoration: none; }
+.encabezado nav a:hover { color: var(--flor); }
+
+/* Portada: texto a la izquierda, invitación viva a la derecha */
+.portada {
+  max-width: 1180px; margin: 0 auto; padding: 2rem 1.5rem 5rem;
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 4rem; align-items: center;
+}
+.foto { width: 96px; height: 96px; border-radius: 50%; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--jade); margin-bottom: 1.75rem; }
+.portada h1 {
+  font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 800; letter-spacing: -.02em;
+  color: var(--anil); max-width: 14ch; margin-bottom: 1.5rem;
+}
+.bajada { max-width: 46ch; color: var(--gris); margin: 0 0 1rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+
+.boton {
+  display: inline-block; padding: .75rem 1.25rem; border-radius: 999px;
+  border: 2px solid var(--anil); color: var(--anil); text-decoration: none; font-weight: 700;
+}
+.boton:hover { border-color: var(--flor); color: var(--flor); }
+.boton-lleno { background: var(--anil); color: #fff; }
+.boton-lleno:hover { background: var(--flor); border-color: var(--flor); color: #fff; }
+
+/* El demo: lo memorable de la página */
+.demo { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.selector { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
+.selector button {
+  font: inherit; font-size: .9rem; cursor: pointer;
+  background: transparent; color: var(--anil); border: 1.5px solid var(--linea);
+  padding: .4rem .9rem; border-radius: 999px;
+}
+.selector button[aria-selected="true"] { background: var(--jade); border-color: var(--jade); color: #fff; }
+.telefono {
+  width: 320px; height: 640px; padding: 12px; border-radius: 44px;
+  background: var(--tinta); box-shadow: 0 30px 60px -20px rgba(35, 48, 94, .45);
+  transform: rotate(-2deg);
+}
+.telefono iframe { width: 100%; height: 100%; border: 0; border-radius: 32px; background: #fff; }
+.abrir-demo { font-size: .95rem; }
+
+/* Proyectos */
+.trabajo, .sobre-mi { max-width: 1180px; margin: 0 auto; padding: 4rem 1.5rem; }
+.trabajo > h2, .sobre-mi > h2, .contacto h2 { font-size: clamp(2rem, 3.5vw, 2.8rem); color: var(--anil); margin-bottom: 2.5rem; }
+
+.proyecto {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 3rem; align-items: start;
+  padding: 2.5rem 0; border-top: 2px solid var(--anil);
+}
+.proyecto h3 { font-size: 1.75rem; color: var(--jade); margin-bottom: 1rem; }
+.proyecto p, .lista-equipo p { max-width: var(--medida); margin: 0 0 .75rem; }
+.aporte strong { color: var(--anil); }
+.tecnologias { color: var(--gris); font-size: .95rem; }
+.enlaces { display: flex; gap: 1.25rem; margin-top: 1rem !important; font-weight: 700; }
+.proyecto-solo { grid-template-columns: 1fr; }
+
+.galeria { margin: 0; display: grid; gap: 1rem; }
+.galeria img { width: 100%; height: auto; border-radius: 12px; background: var(--linea); display: block; }
+
+.subtitulo { font-size: 1.6rem !important; margin: 3.5rem 0 .75rem !important; }
+.intro-equipo { color: var(--gris); max-width: var(--medida); margin: 0 0 2rem; }
+.lista-equipo {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem;
+}
+.lista-equipo li { padding: 1.5rem 0; border-top: 1px solid var(--linea); }
+.lista-equipo h3 { font-size: 1.3rem; margin-bottom: .5rem; }
+.lista-equipo h3 a { color: var(--tinta); }
+.lista-equipo h3 a:hover { color: var(--flor); }
+
+/* Sobre mí */
+.sobre-mi { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: 4rem; }
+.sobre-mi > h2 { grid-column: 1 / -1; }
+.sobre-mi-texto p { max-width: var(--medida); margin: 0 0 1rem; }
+.herramientas { margin: 0; display: grid; gap: 1rem; align-content: start; }
+.herramientas div { border-left: 4px solid var(--jade); padding-left: 1rem; }
+.herramientas dt { font-weight: 700; color: var(--anil); }
+.herramientas dd { margin: 0; color: var(--gris); }
+
+/* Contacto */
+.contacto { background: var(--anil); color: #fff; padding: 5rem 1.5rem; text-align: center; }
+.contacto h2 { color: #fff !important; margin-bottom: 1rem !important; }
+.contacto > p { margin: 0 auto 2rem; max-width: 40ch; color: #D7DCF0; }
+.contacto-enlaces { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+.contacto .boton { border-color: #fff; color: #fff; }
+.contacto .boton-lleno { background: var(--flor); border-color: var(--flor); }
+.contacto .boton:hover { background: #fff; color: var(--anil); border-color: #fff; }
+
+/* Celular */
+@media (max-width: 860px) {
+  .portada, .proyecto, .sobre-mi { grid-template-columns: 1fr; gap: 2.5rem; }
+  .lista-equipo { grid-template-columns: 1fr; }
+  .telefono { transform: none; width: 290px; height: 580px; }
+  .encabezado nav { gap: .9rem; font-size: .95rem; }
+}
+@media (max-width: 480px) {
+  .encabezado { flex-direction: column; align-items: flex-start; }
+}
